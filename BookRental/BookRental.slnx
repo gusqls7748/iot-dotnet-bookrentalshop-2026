@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BookRentalApi/BookRentalApi.csproj" />
+  <Project Path="BookRentalWpf/BookRentalWpf.csproj" Id="7ecaec74-61d3-47f7-a6b8-c51a0b7a18ba" />
+</Solution>
